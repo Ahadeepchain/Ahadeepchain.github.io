@@ -364,6 +364,65 @@
             box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
         }
 
+        /* Academic Books Section */
+        .books {
+            padding: 80px 0;
+            background: white;
+        }
+
+        .books-content {
+            display: grid;
+            grid-template-columns: minmax(220px, 320px) 1fr;
+            gap: 4rem;
+            align-items: center;
+        }
+
+        .books-cover {
+            display: block;
+            width: 100%;
+            max-width: 320px;
+            margin: 0 auto;
+        }
+
+        .books-cover img {
+            width: 100%;
+            height: auto;
+            display: block;
+            border-radius: 8px;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+        }
+
+        .books-text h2 {
+            font-size: 2.5rem;
+            font-weight: 700;
+            margin-bottom: 1.5rem;
+            color: #333;
+        }
+
+        .books-text p {
+            font-size: 1.1rem;
+            color: #666;
+            margin-bottom: 1rem;
+            line-height: 1.8;
+        }
+
+        .books-links {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+            margin-top: 1.5rem;
+        }
+
+        .books-links a {
+            display: inline-block;
+            padding: 0.6rem 1.2rem;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            font-size: 0.95rem;
+        }
+
         /* CTA Section */
         .cta {
             background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
@@ -434,9 +493,14 @@
                 font-size: 2rem;
             }
 
-            .about-content {
+            .about-content,
+            .books-content {
                 grid-template-columns: 1fr;
                 gap: 2rem;
+            }
+
+            .books-text h2 {
+                font-size: 2rem;
             }
 
             .nav-menu {
@@ -498,12 +562,13 @@
                 <li><a href="#research">自主研究</a></li>
                 <li><a href="/chat_pro/">专业检索</a></li>
                 <li><a href="/aibook/">学术著作</a></li>
+                <li><a href="#agent">个人助手</a></li>
                 <li class="dropdown">
                     <a href="#" class="dropdown-toggle">研究成果</a>
                     <div class="dropdown-content">
                         <a href="/vpp/">虚拟电厂VPP</a>
                         <a href="/aiot/">AIoT物联网</a>
-                        <a href="#offshore-wind">海上风电</a>
+                        <a href="#offshore-wind">海上风电V-Q</a>
                     </div>
                 </li>
                 <li><a href="about.html" target="_blank">联系我们</a></li>
@@ -520,6 +585,26 @@
             <p style="font-size: 1.4rem; font-weight: 600; color: #667eea; margin: 2rem 0 1rem 4rem;">    🚀 赋能个人能力边界突破 💡</p>
         </div>
         <img src="agent.jpg" alt="Deepchain AI" class="hero-image">
+    </section>
+
+    <!-- Academic Books Section -->
+    <section class="books" id="books">
+        <div class="container">
+            <div class="books-content">
+                <a class="books-cover" href="/aibook/">
+                    <img src="aibook.jpg" alt="《人工智能基础：机器学习、深度学习与大模型》封面">
+                </a>
+                <div class="books-text">
+                    <h2>学术著作</h2>
+                    <p>《人工智能基础：机器学习、深度学习与大模型》</p>
+                    <p>刘学智　著　上海交通大学出版社，2027</p>
+                    <div class="books-links">
+                        <a href="/aibook/">查看彩图</a>
+                        <a href="/allfigures/深入浅出人工智能基础-全书插图.html">全书插图</a>
+                    </div>
+                </div>
+            </div>
+        </div>
     </section>
 
     <!-- Features Section -->
